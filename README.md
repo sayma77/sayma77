@@ -58,5 +58,5 @@ I enjoy problem solving and building tools people can actually use. My work span
 ### Contribution Graph
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph-gold-gamma.vercel.app/graph?username=sayma77&bg_color=00000000&color=1f9c8f&line=1f9c8f&point=c9d1d9&area=true&hide_border=true" alt="activity graph" />
+  <img src="https://streak-stats.demolab.com?user=sayma77&theme=tokyonight&hide_border=true&background=00000000&ring=1f9c8f&fire=ff9bce&currStreakLabel=1f9c8f" alt="All-time contributions and streak" />
 </p>
