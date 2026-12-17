@@ -55,8 +55,6 @@ I enjoy problem solving and building tools people can actually use. My work span
   <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api/top-langs/?username=sayma77&layout=compact&theme=tokyonight&title_color=1f9c8f&icon_color=1f9c8f&hide_border=true&bg_color=00000000&langs_count=8" alt="top langs" />
 </p>
 
-### Contribution Graph
-
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=sayma77&theme=tokyonight&hide_border=true&background=00000000&ring=1f9c8f&fire=ff9bce&currStreakLabel=1f9c8f" alt="All-time contributions and streak" />
 </p>
